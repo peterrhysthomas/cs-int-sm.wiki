@@ -1,0 +1,5 @@
+Your team has a range of skills and experience, from junior developers to people with 15 years of experience.  Also, there are team members who are expert on their systems and ones who know very little about the solution. 
+
+At the standup you notice that Tom, one of the experienced team members is very vocal, they are always telling the other team members what tasks to take and how to develop the solutions and it seems that they are keeping some tasks for themselves.  Once another team Jo took a task and Tom said 'no, you do not know how to do that, I will do it' and took the task from them, this caused some friction at the standup and upset Jo.  Another time, Tom was not at the standup and no-one knew what tasks Tom was working on, also the remaining team were afraid to pick up some tasks as they felt they did not understand that area of the system as well as Tom, this meant that the highest priority tasks were not completed that day.
+
+What would you say to Tom and the rest of the team?
