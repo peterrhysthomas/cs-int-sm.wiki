@@ -26,5 +26,7 @@ Eventually, you learned how to increase business agility by implementing a hybri
 # Scenarios
 
 [The one at the standup](standup)
+
 [The one at the demo](demo)
+
 [The one about Kanban](kanban)
