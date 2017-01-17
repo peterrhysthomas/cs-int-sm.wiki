@@ -1,4 +1,4 @@
-# Scrum Manager & Agile Coach Interviews
+# Scrum Master & Agile Coach Interviews
 
 This repository is a collection of interview material to use within interviews, conversations or to spark conversations relating the agile coaching techniques
 
