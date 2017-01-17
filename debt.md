@@ -1,0 +1,7 @@
+You have been plotting your team's historical velocity over the past 6 months.  You notice a downward trend in the velocity from 30 points per sprint 6 months ago to 20 points per sprint for the last 3 sprints.  You wonder what might be causing this.
+
+You arrange a retrospective for the team and ask the team why this might be happening.  The team say that it is getting more and more difficult to write code around a particularly complex part of the solution and it takes longer and longer each time a change is needed in that area.  Also, the build process runs out of disk space about 2 times per week and then takes 1 hour for someone to fix.  Finally the automated tests are intermittently failing and it takes several attempts to get all the tests to pass.  All of these are adding up to additional time for the team to get the work done.
+
+You ask whether these items fixable and how long they would take.  The team say that each item would be 10 points of effort, their current velocity is 20 points so this would be 1.5 sprints of effort for the team.  But the team's product owner is very demanding and focussed very closely on the team delivering new features every sprint, so the team has been afraid to mention these items to the product owner as they feel the product owner would not prioritise them.
+
+What would you suggest?
