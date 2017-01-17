@@ -30,3 +30,5 @@ Eventually, you learned how to increase business agility by implementing a hybri
 [The one at the demo](demo)
 
 [The one about Kanban](kanban)
+
+[The one about drag](drag)
